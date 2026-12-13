@@ -1,7 +1,5 @@
 # MTA NaaB:RPG Gamemode v1.2.0
 
-> **آرشیو شده:** این مخزن دیگر نگهداری نمی‌شود و صرفاً جهت دسترسی تاریخی نگهداری شده است.
-
 GTA:SA [MTA](https://multitheftauto.com) NaaB:RPG advanced game-mode (fa-IR).
 
 ![NaaB:RPG](screenshots/1.png)
