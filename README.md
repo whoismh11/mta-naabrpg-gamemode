@@ -171,9 +171,3 @@ GTA:SA [MTA](https://multitheftauto.com) NaaB:RPG advanced game-mode (fa-IR).
 ![NaaB:RPG](screenshots/8.png)
 ![NaaB:RPG](screenshots/9.png)
 ![NaaB:RPG](screenshots/10.png)
-
-## مجوز (License)
-
-© 2023–2026 Mohammad Hadadpour (`whoismh11`).
-
-این پروژه تحت مجوز **GNU Affero General Public License v3.0 (GNU AGPLv3)** منتشر شده است. برای جزئیات بیشتر فایل [LICENSE](LICENSE) را ببینید.
